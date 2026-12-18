@@ -10,3 +10,9 @@
 - sha256：`95567a1a16c6a58313d379c674cbee49b91659bd879f392b95a3936ddeeda42e`
 
 安装：游戏长按 → Add-ons → Install → Dual screen mods，选 zip。
+
+下载：`BreathOfTheWild-1.1.1-official-lite-cn2.dsmod.zip.b64.part1..3` 是 zip 的 base64 文本，解码还原：
+
+```sh
+cat BreathOfTheWild-1.1.1-official-lite-cn2.dsmod.zip.b64.part* | base64 -d > BreathOfTheWild-1.1.1-official-lite-cn2.dsmod.zip
+```
